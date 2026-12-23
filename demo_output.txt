@@ -1,0 +1,131 @@
+Script started on 2026-12-23 07:59:34+05:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="168" LINES="44"]
+[?2004h]0;izzain@DESKTOP-G8SF81P: ~[01;32mizzain@DESKTOP-G8SF81P[00m:[01;34m~[00m$ cd ~/s[KSmart [KStudentSysmte[K[K[Ktem
+[?2004l[?2004h]0;izzain@DESKTOP-G8SF81P: ~/SmartStudentSystem[01;32mizzain@DESKTOP-G8SF81P[00m:[01;34m~/SmartStudentSystem[00m$ bash smart_student.sh
+[?2004l========================================
+    SMART STUDENT MANAGEMENT SYSTEM
+========================================
+1. Add New Student
+2. View All Students
+3. Search Student
+4. Mark Attendance
+5. View Attendance Report
+6. Exit
+========================================
+Enter your choice: 1
+========================================
+             ADD NEW STUDENT
+========================================
+Enter Student ID: 6654
+Enter Student Name: Elif Fatima
+Enter Department: C BSIT
+Enter Semester: 3
+Enter Phone Number: 099772355
+Student Record Added Successfully!
+
+========================================
+    SMART STUDENT MANAGEMENT SYSTEM
+========================================
+1. Add New Student
+2. View All Students
+3. Search Student
+4. Mark Attendance
+5. View Attendance Report
+6. Exit
+========================================
+Enter your choice: 2
+========================================
+              STUDENT RECORDS
+========================================
+ID       Name                 Department             Semester     Phone          
+-----------------------------------------------------------------------
+5073     Izza                 BSSE                   5            098738993      
+6654     Elif Fatima          BSIT                   3            099772355      
+-----------------------------------------------------------------------
+
+========================================
+    SMART STUDENT MANAGEMENT SYSTEM
+========================================
+1. Add New Student
+2. View All Students
+3. Search Student
+4. Mark Attendance
+5. View Attendance Report
+6. Exit
+========================================
+Enter your choice: 3
+========================================
+              SEARCH STUDENT
+========================================
+Enter Student ID or Name: i 5 Izza
+
+Student ID: 5073
+Student Name: Izza
+Department: BSSE
+Semester: 5
+Phone: 098738993
+
+
+========================================
+    SMART STUDENT MANAGEMENT SYSTEM
+========================================
+1. Add New Student
+2. View All Students
+3. Search Student
+4. Mark Attendance
+5. View Attendance Report
+6. Exit
+========================================
+Enter your choice: 4
+========================================
+              MARK ATTENDANCE
+========================================
+Enter Student ID: 6654
+1. Present
+2. Absent
+Select Attendance Status: 2
+Attendance Marked Successfully!
+
+========================================
+    SMART STUDENT MANAGEMENT SYSTEM
+========================================
+1. Add New Student
+2. View All Students
+3. Search Student
+4. Mark Attendance
+5. View Attendance Report
+6. Exit
+========================================
+Enter your choice: 5
+========================================
+             ATTENDANCE REPORT
+========================================
+Date            Student ID      Student Name           Status      
+----------------------------------------------------------------
+2026-12-19      5073            Izza                   Present     
+2026-12-22      5073            Izza                   Present     
+2026-12-23      6654            Elif Fatima            Absent      
+----------------------------------------------------------------
+
+========================================
+    SMART STUDENT MANAGEMENT SYSTEM
+========================================
+1. Add New Student
+2. View All Students
+3. Search Student
+4. Mark Attendance
+5. View Attendance Report
+6. Exit
+========================================
+Enter your choice: 6
+Thank You for Using Smart Student Management System!
+[?2004h]0;izzain@DESKTOP-G8SF81P: ~/SmartStudentSystem[01;32mizzain@DESKTOP-G8SF81P[00m:[01;34m~/SmartStudentSystem[00m$ ls -lh
+[?2004ltotal 16K
+-rw-r--r-- 1 izzain izzain   83 Dec 23 08:01  attendance.txt
+-rw-r--r-- 1 izzain izzain    0 Dec 19 16:46 'attendance.txt'$'\r\r'
+-rwxr-xr-x 1 izzain izzain 5.5K Dec 19 16:48  [0m[01;32msmart_student.sh[0m
+-rw-r--r-- 1 izzain izzain   77 Dec 23 08:01  students.txt
+-rw-r--r-- 1 izzain izzain    0 Dec 19 16:46 'students.txt'$'\r\r'
+[?2004h]0;izzain@DESKTOP-G8SF81P: ~/SmartStudentSystem[01;32mizzain@DESKTOP-G8SF81P[00m:[01;34m~/SmartStudentSystem[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-23 08:05:03+05:00 [COMMAND_EXIT_CODE="0"]
